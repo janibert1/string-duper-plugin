@@ -1,0 +1,5 @@
+name: StringDuper
+version: 1.0
+main: nl.jdries.stringduper.StringDuper
+api-version: "26.1.2"
+description: Tripwire string dupe — breaking an attached hook drops one bonus string
